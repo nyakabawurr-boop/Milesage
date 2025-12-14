@@ -119,8 +119,7 @@ A typical optimisation run produces:
   - Full-screen mode and zoom to inspect neighbourhoods.
 
 - **Exports**
-  [Uploading milesage_routes_20251214_045128.csv…]()
-
+  https://drive.google.com/file/d/1QlSsH5ZH9upf6wTzsiqCDbqWL8jpLOCu/view?usp=sharing
   [milesage_report_20251214_045130.pdf](https://github.com/user-attachments/files/24147654/milesage_report_20251214_045130.pdf)
 
   - CSV: per-vehicle “driver manifest” with ordered stops.  
@@ -150,7 +149,7 @@ Built as part of **ISOM 839 – Prescriptive Analytics**
 **Program:** M.S. in Business Analytics, Suffolk University.
 
 **Author:** Raymond Royal Nyakabawu  
-**LinkedIn:** _[Add your LinkedIn profile link]_  
+**LinkedIn:** _[www.linkedin.com/in/raymond-royal]_  
 **Email:** _[nyakabawurr@gmail.com]_
 
 ---
